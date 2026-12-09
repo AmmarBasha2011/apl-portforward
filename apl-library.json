@@ -1,20 +1,20 @@
 {
-  "name": "portforward",
-  "package": "portforward",
-  "version": "1.0.0",
-  "title": "مكتبة portforward — مكتبة portforward للغة APL للغة APL",
-  "description": "مكتبة portforward للغة APL. كلمات عربية للغة APL تلف حزمة portforward.",
-  "entry": "portforward_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "portforward"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "portforward"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-portforward"
+ "name": "portforward",
+ "package": "portforward",
+ "version": "1.0.0",
+ "title": "مكتبة portforward للغة APL",
+ "description": "مكتبة portforward للغة APL. كلمات عربية للغة APL تلف حزمة portforward.",
+ "entry": "portforward_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "portforward"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "portforward"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-portforward"
 }
