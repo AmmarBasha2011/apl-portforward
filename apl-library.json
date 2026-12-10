@@ -3,7 +3,7 @@
  "package": "portforward",
  "version": "1.0.0",
  "title": "مكتبة portforward للغة APL",
- "description": "مكتبة portforward للغة APL. كلمات عربية للغة APL تلف حزمة portforward.",
+ "description": "تحويل منافذ Kubernetes إلى المحلي بأسماء عربية: التوجيه غير المتزامن والإيقاف.",
  "entry": "portforward_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
